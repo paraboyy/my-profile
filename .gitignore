@@ -1,0 +1,16 @@
+# Ignore files
+.DS_Store
+.env
+.env.local
+.env.*.local
+*.log
+node_modules/
+dist/
+.vscode/
+.idea/
+
+# IDE
+*.sublime-project
+*.sublime-workspace
+.vscode/*
+!.vscode/extensions.json
