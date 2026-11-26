@@ -16,7 +16,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
         rel="stylesheet">
 
     <!-- Font Awesome -->
@@ -50,19 +50,24 @@
     <nav class="navbar" id="navbar">
         <div class="nav-container">
             <a href="#home" class="logo">
-                <span class="logo-text">AS</span>
+                <span class="logo-text">AS</span><span class="logo-dev">.dev</span>
                 <span class="logo-dot"></span>
             </a>
 
             <ul class="nav-menu" id="navMenu">
-                <li><a href="#home" class="nav-link" data-text="Beranda">Beranda</a></li>
-                <li><a href="#tentang" class="nav-link" data-text="Tentang">Tentang</a></li>
-                <li><a href="#keahlian" class="nav-link" data-text="Keahlian">Keahlian</a></li>
-                <li><a href="#project" class="nav-link" data-text="Portfolio">Portfolio</a></li>
-                <li><a href="#kontak" class="nav-link" data-text="Kontak">Kontak</a></li>
+                <li><a href="#home" class="nav-link" data-text="Home">Home</a></li>
+                <li><a href="#tentang" class="nav-link" data-text="About">About</a></li>
+                <li><a href="#keahlian" class="nav-link" data-text="Skills">Skills</a></li>
+                <li><a href="#project" class="nav-link" data-text="Projects">Projects</a></li>
+                <li><a href="#experience" class="nav-link" data-text="Experience">Experience</a></li>
+                <li><a href="#kontak" class="nav-link" data-text="Contact">Contact</a></li>
             </ul>
 
             <div class="nav-right">
+                <a href="#" class="btn-cv" id="btnDownloadCV" title="Download CV">
+                    <i class="fas fa-download"></i>
+                    <span>Download CV</span>
+                </a>
                 <button class="theme-toggle" id="themeToggle" title="Toggle theme" aria-label="Toggle dark mode">
                     <i class="fas fa-moon" id="themeIcon"></i>
                 </button>
@@ -81,12 +86,18 @@
     <!-- Mobile Menu -->
     <div class="mobile-menu" id="mobileMenu">
         <ul>
-            <li><a href="#home" class="mobile-nav-link"><i class="fas fa-home"></i> Beranda</a></li>
-            <li><a href="#tentang" class="mobile-nav-link"><i class="fas fa-user"></i> Tentang</a></li>
-            <li><a href="#keahlian" class="mobile-nav-link"><i class="fas fa-code"></i> Keahlian</a></li>
-            <li><a href="#project" class="mobile-nav-link"><i class="fas fa-briefcase"></i> Portfolio</a></li>
-            <li><a href="#kontak" class="mobile-nav-link"><i class="fas fa-envelope"></i> Kontak</a></li>
+            <li><a href="#home" class="mobile-nav-link"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="#tentang" class="mobile-nav-link"><i class="fas fa-user"></i> About</a></li>
+            <li><a href="#keahlian" class="mobile-nav-link"><i class="fas fa-code"></i> Skills</a></li>
+            <li><a href="#project" class="mobile-nav-link"><i class="fas fa-briefcase"></i> Projects</a></li>
+            <li><a href="#experience" class="mobile-nav-link"><i class="fas fa-timeline"></i> Experience</a></li>
+            <li><a href="#kontak" class="mobile-nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
         </ul>
+        <div class="mobile-cv-btn">
+            <a href="#" class="btn btn-primary" id="mobileBtnCV" style="width:100%;justify-content:center;margin-top:1rem;">
+                <i class="fas fa-download"></i> Download CV
+            </a>
+        </div>
     </div>
 
     <!-- Scroll Progress Bar -->
@@ -135,7 +146,7 @@
                 <div class="hero-social">
                     <a href="#" class="hero-social-link" title="GitHub"><i class="fab fa-github"></i></a>
                     <a href="#" class="hero-social-link" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://wa.me/6282340619880" class="hero-social-link" title="WhatsApp" target="_blank"><i
+                    <a href="https://wa.me/6281234567890" class="hero-social-link" title="WhatsApp" target="_blank"><i
                             class="fab fa-whatsapp"></i></a>
                     <a href="#" class="hero-social-link" title="Instagram"><i class="fab fa-instagram"></i></a>
                 </div>
@@ -222,8 +233,7 @@
                         <p class="intro-roles">Mahasiswa Semester Akhir • IT Teacher • Full Stack Developer</p>
                         <p class="intro-desc">
                             Mahasiswa <strong>Teknologi Informasi</strong> yang passionate terhadap dunia teknologi dan
-                            pengembangan digital. Aktif berbagi pengetahuan sebagai <strong>Teacher IT di TimeDoor
-                                Academy</strong>.
+                            pengembangan digital. Aktif berbagi pengetahuan sebagai <strong>IT di CodeSpark</strong>.
                         </p>
                     </div>
                 </div>
@@ -234,8 +244,7 @@
                         <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
                         <div>
                             <span class="contact-label">WhatsApp / Telepon</span>
-                            <a href="https://wa.me/6282340619880" target="_blank" class="contact-value">082 340 619
-                                880</a>
+                            <a href="https://wa.me/6281234567890" target="_blank" class="contact-value">0812 3456 7890</a>
                         </div>
                     </div>
                     <div class="contact-card-item">
@@ -268,7 +277,7 @@
                             <i class="fas fa-chalkboard-user"></i>
                         </div>
                         <div class="timeline-body glass-card">
-                            <h4>IT Teacher — TimeDoor Academy</h4>
+                            <h4>IT — CodeSpark</h4>
                             <span class="timeline-badge accent">Mentor & Educator</span>
                             <p>Memberikan pembelajaran interaktif tentang teknologi informasi kepada siswa-siswa dengan
                                 studi kasus nyata dari dunia industri.</p>
@@ -337,96 +346,83 @@
             <p class="section-subtitle">Teknologi dan tools yang saya kuasai untuk menciptakan solusi digital</p>
         </div>
 
-        <div class="skills-grid">
-            <div class="skill-card-3d tilt-card reveal" data-delay="0">
-                <div class="skill-card-inner glass-card">
-                    <div class="skill-card-glow glow-purple"></div>
-                    <div class="skill-icon-wrap">
-                        <i class="fas fa-palette"></i>
+        <!-- Skills Category Chips -->
+        <div class="skills-categories reveal">
+            <div class="skill-category-row" data-delay="0">
+                <div class="skill-category-card glass-card">
+                    <div class="skill-category-header">
+                        <div class="skill-cat-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h3>Frontend</h3>
                     </div>
-                    <h3>UI/UX Designer</h3>
-                    <p>Merancang interface yang intuitif dan user experience luar biasa dengan pendekatan design
-                        thinking.</p>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Figma</span>
-                        <span class="skill-tag">Design System</span>
-                        <span class="skill-tag">Prototyping</span>
-                        <span class="skill-tag">Wireframing</span>
-                    </div>
-                    <div class="skill-progress-wrap">
-                        <div class="skill-progress-bar">
-                            <div class="skill-progress-fill" data-width="85"></div>
-                        </div>
-                        <span class="skill-progress-label">85%</span>
+                    <div class="skill-chips">
+                        <span class="skill-chip"><i class="fab fa-html5"></i> HTML5</span>
+                        <span class="skill-chip"><i class="fab fa-css3-alt"></i> CSS3</span>
+                        <span class="skill-chip"><i class="fab fa-js"></i> JavaScript</span>
+                        <span class="skill-chip"><i class="fab fa-vuejs"></i> Vue.js</span>
+                        <span class="skill-chip"><i class="fab fa-react"></i> React</span>
+                        <span class="skill-chip">Tailwind CSS</span>
                     </div>
                 </div>
             </div>
 
-            <div class="skill-card-3d tilt-card reveal" data-delay="100">
-                <div class="skill-card-inner glass-card">
-                    <div class="skill-card-glow glow-blue"></div>
-                    <div class="skill-icon-wrap blue">
-                        <i class="fas fa-laptop-code"></i>
+            <div class="skill-category-row" data-delay="100">
+                <div class="skill-category-card glass-card">
+                    <div class="skill-category-header">
+                        <div class="skill-cat-icon backend"><i class="fas fa-server"></i></div>
+                        <h3>Backend</h3>
                     </div>
-                    <h3>Frontend Developer</h3>
-                    <p>Membangun interface yang responsif dan interaktif dengan teknologi web terkini.</p>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Vue.js</span>
-                        <span class="skill-tag">HTML/CSS</span>
-                        <span class="skill-tag">JavaScript</span>
-                        <span class="skill-tag">Responsive</span>
-                    </div>
-                    <div class="skill-progress-wrap">
-                        <div class="skill-progress-bar">
-                            <div class="skill-progress-fill blue" data-width="80"></div>
-                        </div>
-                        <span class="skill-progress-label">80%</span>
+                    <div class="skill-chips">
+                        <span class="skill-chip"><i class="fab fa-laravel"></i> Laravel</span>
+                        <span class="skill-chip"><i class="fab fa-php"></i> PHP</span>
+                        <span class="skill-chip"><i class="fab fa-node-js"></i> Node.js</span>
+                        <span class="skill-chip">Express</span>
+                        <span class="skill-chip">REST API</span>
                     </div>
                 </div>
             </div>
 
-            <div class="skill-card-3d tilt-card reveal" data-delay="200">
-                <div class="skill-card-inner glass-card">
-                    <div class="skill-card-glow glow-green"></div>
-                    <div class="skill-icon-wrap green">
-                        <i class="fas fa-server"></i>
+            <div class="skill-category-row" data-delay="200">
+                <div class="skill-category-card glass-card">
+                    <div class="skill-category-header">
+                        <div class="skill-cat-icon database"><i class="fas fa-database"></i></div>
+                        <h3>Database</h3>
                     </div>
-                    <h3>Backend Developer</h3>
-                    <p>Mengembangkan API dan logika server yang robust dan scalable untuk berbagai aplikasi.</p>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Laravel</span>
-                        <span class="skill-tag">PHP</span>
-                        <span class="skill-tag">MySQL</span>
-                        <span class="skill-tag">REST API</span>
-                    </div>
-                    <div class="skill-progress-wrap">
-                        <div class="skill-progress-bar">
-                            <div class="skill-progress-fill green" data-width="75"></div>
-                        </div>
-                        <span class="skill-progress-label">75%</span>
+                    <div class="skill-chips">
+                        <span class="skill-chip">MySQL</span>
+                        <span class="skill-chip">PostgreSQL</span>
+                        <span class="skill-chip">MongoDB</span>
                     </div>
                 </div>
             </div>
 
-            <div class="skill-card-3d tilt-card reveal" data-delay="300">
-                <div class="skill-card-inner glass-card">
-                    <div class="skill-card-glow glow-pink"></div>
-                    <div class="skill-icon-wrap pink">
-                        <i class="fas fa-gamepad"></i>
+            <div class="skill-category-row" data-delay="300">
+                <div class="skill-category-card glass-card">
+                    <div class="skill-category-header">
+                        <div class="skill-cat-icon tools"><i class="fas fa-tools"></i></div>
+                        <h3>Tools</h3>
                     </div>
-                    <h3>Game Developer</h3>
-                    <p>Menciptakan game yang interaktif dan engaging dengan Roblox Studio menggunakan Lua.</p>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Roblox Studio</span>
-                        <span class="skill-tag">Lua</span>
-                        <span class="skill-tag">Game Design</span>
-                        <span class="skill-tag">3D</span>
+                    <div class="skill-chips">
+                        <span class="skill-chip"><i class="fab fa-git-alt"></i> Git</span>
+                        <span class="skill-chip"><i class="fab fa-github"></i> GitHub</span>
+                        <span class="skill-chip"><i class="fab fa-figma"></i> Figma</span>
+                        <span class="skill-chip">VS Code</span>
+                        <span class="skill-chip">Postman</span>
                     </div>
-                    <div class="skill-progress-wrap">
-                        <div class="skill-progress-bar">
-                            <div class="skill-progress-fill pink" data-width="70"></div>
-                        </div>
-                        <span class="skill-progress-label">70%</span>
+                </div>
+            </div>
+
+            <div class="skill-category-row" data-delay="400">
+                <div class="skill-category-card glass-card">
+                    <div class="skill-category-header">
+                        <div class="skill-cat-icon soft"><i class="fas fa-users"></i></div>
+                        <h3>Soft Skills</h3>
+                    </div>
+                    <div class="skill-chips">
+                        <span class="skill-chip">Problem Solving</span>
+                        <span class="skill-chip">Teamwork</span>
+                        <span class="skill-chip">Communication</span>
+                        <span class="skill-chip">Adaptability</span>
+                        <span class="skill-chip">Fast Learner</span>
                     </div>
                 </div>
             </div>
@@ -646,6 +642,94 @@
     </section>
 
     <!-- ========================
+         EXPERIENCE SECTION
+         ======================== -->
+    <section id="experience" class="experience section">
+        <div class="section-header reveal">
+            <span class="section-label">My Journey</span>
+            <h2 class="section-title">Experience & <span class="gradient-text">Activity</span></h2>
+            <p class="section-subtitle">Perjalanan akademik, organisasi, dan pengalaman kerja yang membentuk saya</p>
+        </div>
+
+        <div class="experience-timeline">
+            <div class="exp-item reveal" data-delay="0">
+                <div class="exp-year">2026</div>
+                <div class="exp-connector">
+                    <div class="exp-dot"></div>
+                    <div class="exp-line"></div>
+                </div>
+                <div class="exp-card glass-card">
+                    <div class="exp-badge">Internship</div>
+                    <h3 class="exp-title">Frontend Developer Intern</h3>
+                    <span class="exp-place"><i class="fas fa-building"></i> Tech Company</span>
+                    <p class="exp-desc">Membantu membangun dashboard internal menggunakan React dan API integration. Berkolaborasi dengan tim dalam agile development cycle.</p>
+                    <div class="exp-stack">
+                        <span>React</span>
+                        <span>REST API</span>
+                        <span>Git</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="exp-item reveal" data-delay="100">
+                <div class="exp-year">2025</div>
+                <div class="exp-connector">
+                    <div class="exp-dot"></div>
+                    <div class="exp-line"></div>
+                </div>
+                <div class="exp-card glass-card">
+                    <div class="exp-badge active">Aktif</div>
+                    <h3 class="exp-title">IT — CodeSpark</h3>
+                    <span class="exp-place"><i class="fas fa-chalkboard-teacher"></i> CodeSpark</span>
+                    <p class="exp-desc">Memberikan pembelajaran interaktif tentang teknologi informasi kepada siswa dengan studi kasus nyata dari dunia industri. Mengajar web development, programming fundamentals, dan design thinking.</p>
+                    <div class="exp-stack">
+                        <span>Teaching</span>
+                        <span>Web Dev</span>
+                        <span>Curriculum Design</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="exp-item reveal" data-delay="200">
+                <div class="exp-year">2025</div>
+                <div class="exp-connector">
+                    <div class="exp-dot"></div>
+                    <div class="exp-line"></div>
+                </div>
+                <div class="exp-card glass-card">
+                    <div class="exp-badge">Teaching</div>
+                    <h3 class="exp-title">Asisten Praktikum Pemrograman Web</h3>
+                    <span class="exp-place"><i class="fas fa-university"></i> Universitas</span>
+                    <p class="exp-desc">Mendampingi mahasiswa dalam memahami HTML, CSS, JavaScript, dan konsep responsive design. Membantu proses evaluasi dan penilaian praktikum.</p>
+                    <div class="exp-stack">
+                        <span>HTML/CSS</span>
+                        <span>JavaScript</span>
+                        <span>Responsive Design</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="exp-item reveal" data-delay="300">
+                <div class="exp-year">2023</div>
+                <div class="exp-connector">
+                    <div class="exp-dot last"></div>
+                </div>
+                <div class="exp-card glass-card">
+                    <div class="exp-badge education">Education</div>
+                    <h3 class="exp-title">Mahasiswa Teknologi Informasi</h3>
+                    <span class="exp-place"><i class="fas fa-graduation-cap"></i> Universitas — Semester Akhir</span>
+                    <p class="exp-desc">Mendalami berbagai aspek teknologi informasi dengan fokus pada pengembangan software, sistem informasi, dan teknologi web terkini.</p>
+                    <div class="exp-stack">
+                        <span>Software Engineering</span>
+                        <span>Database</span>
+                        <span>UI/UX</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================
          CONTACT SECTION
          ======================== -->
     <section id="kontak" class="contact section">
@@ -669,14 +753,14 @@
                         menghubungi saya!</p>
 
                     <div class="contact-methods">
-                        <a href="https://wa.me/6282340619880" class="contact-method-btn" target="_blank"
+                        <a href="https://wa.me/6281234567890" class="contact-method-btn" target="_blank"
                             id="btnWhatsapp">
                             <div class="method-icon whatsapp">
                                 <i class="fab fa-whatsapp"></i>
                             </div>
                             <div class="method-info">
                                 <span class="method-label">WhatsApp</span>
-                                <span class="method-value">082 340 619 880</span>
+                                <span class="method-value">0812 3456 7890</span>
                             </div>
                             <i class="fas fa-arrow-right method-arrow"></i>
                         </a>
@@ -758,14 +842,28 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="footer-content">
-            <div class="footer-logo">AS</div>
-            <p class="footer-text">© 2026 Adhim Satya Nugraha. Crafted with <span class="heart">❤️</span> and passion.
-            </p>
-            <div class="footer-links">
-                <a href="#home">Beranda</a>
-                <a href="#tentang">Tentang</a>
-                <a href="#project">Portfolio</a>
-                <a href="#kontak">Kontak</a>
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="footer-logo">AS<span class="footer-logo-dev">.dev</span></div>
+                    <p class="footer-tagline">Built with curiosity and clean code.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="footer-social-link" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" class="footer-social-link" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://wa.me/6281234567890" class="footer-social-link" title="WhatsApp" aria-label="WhatsApp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" class="footer-social-link" title="Instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copy">© 2026 Adhim Satya Nugraha. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#tentang">About</a>
+                    <a href="#keahlian">Skills</a>
+                    <a href="#project">Projects</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#kontak">Contact</a>
+                </div>
             </div>
         </div>
     </footer>

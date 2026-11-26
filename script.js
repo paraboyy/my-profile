@@ -67,7 +67,7 @@ const Particles = (() => {
     let W, H, particles = [], mouse = { x: -1000, y: -1000 };
 
     const PARTICLE_COUNT = window.innerWidth < 768 ? 50 : 100;
-    const COLORS = ['#6366f1', '#8b5cf6', '#ec4899', '#06b6d4', '#10b981'];
+    const COLORS = ['#2563EB', '#3b82f6', '#7c3aed', '#0891b2', '#059669'];
 
     const resize = () => {
         W = canvas.width = window.innerWidth;
@@ -131,8 +131,8 @@ const Particles = (() => {
                     ctx.beginPath();
                     ctx.moveTo(particles[i].x, particles[i].y);
                     ctx.lineTo(particles[j].x, particles[j].y);
-                    ctx.strokeStyle = '#6366f1';
-                    ctx.globalAlpha = (1 - dist / 100) * 0.12;
+                    ctx.strokeStyle = '#2563EB';
+                    ctx.globalAlpha = (1 - dist / 100) * 0.10;
                     ctx.lineWidth = 0.6;
                     ctx.stroke();
                 }
@@ -315,6 +315,22 @@ const Reveal = (() => {
     }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
 
     els.forEach(el => observer.observe(el));
+
+    // Also observe skill-category-row elements
+    const skillRows = qsa('.skill-category-row');
+    const skillObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const delay = entry.target.dataset.delay || 0;
+                setTimeout(() => {
+                    entry.target.classList.add('visible');
+                }, parseInt(delay));
+                skillObserver.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    skillRows.forEach(el => skillObserver.observe(el));
 })();
 
 /* ========================
@@ -751,7 +767,7 @@ const styles = [
 console.log('%c👋 Adhim Satya Nugraha — Portfolio', styles[0]);
 console.log('%cUI/UX Designer | Full Stack Developer | Creative Developer', styles[1]);
 console.log('%cLet\'s create something amazing together! 🚀', styles[2]);
-console.log('%c📱 WhatsApp: wa.me/6282340619880', 'color: #25d366; font-size: 12px;');
+console.log('%c📱 WhatsApp: wa.me/6281234567890', 'color: #25d366; font-size: 12px;');
 
 /* ========================
    PROJECT DETAIL MODAL
