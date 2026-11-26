@@ -767,7 +767,7 @@ const styles = [
 console.log('%c👋 Adhim Satya Nugraha — Portfolio', styles[0]);
 console.log('%cUI/UX Designer | Full Stack Developer | Creative Developer', styles[1]);
 console.log('%cLet\'s create something amazing together! 🚀', styles[2]);
-console.log('%c📱 WhatsApp: wa.me/6281234567890', 'color: #25d366; font-size: 12px;');
+console.log('%c📱 WhatsApp: wa.me/6285798765432', 'color: #25d366; font-size: 12px;');
 
 /* ========================
    PROJECT DETAIL MODAL
